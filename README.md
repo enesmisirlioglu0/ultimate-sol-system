@@ -2,6 +2,8 @@
 
 ![Ultimate Sol System sistem görünümü](mod/thumbnail.png)
 
+[Steam Atölyesi](https://steamcommunity.com/sharedfiles/filedetails/?id=3846231789) · [GitHub deposu](https://github.com/enesmisirlioglu0/ultimate-sol-system)
+
 `Ultimate Sol System`, Stellaris 4.6 için seçilebilir bir özel başlangıç sistemi modudur.
 Yeni imparatorluk oluştururken başlangıç sistemi listesinden **Ultimate Sol System** seçilir. Oyun normal ve rastgele bir galaksi üretir; yalnızca oyuncunun başlangıç sistemi bu moddaki düzenle gelir.
 
@@ -40,7 +42,7 @@ tarzına göre düzenleyebilirsin. **Sistemin iskeleti bizden; galaksinin geri k
 GitHub deposu bağlamında isteğe bağlı bir düzenleme aracıdır: sistemi oyun tarzına
 göre elle değiştirmek istersen kullanabilirsin. Ultimate Sol System'ın çekirdeği
 tek başına oynanabilir kalır. Steam Atölyesi sürümünde ise kullanıcı isteğiyle
-Galaxy Forge, **Gerekli Öğeler** bölümüne eklenecektir.
+Galaxy Forge, **Gerekli Öğeler** bölümüne eklenmiştir.
 
 ## Bilerek taşınmayan save verileri
 
