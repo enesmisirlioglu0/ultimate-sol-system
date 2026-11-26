@@ -1,0 +1,317 @@
+# Ultimate Sol System
+# Layout extracted from the user's unprogressed 2200.01.01 GÜNEŞ save.
+# This deliberately contains geometry only: bodies, classes, sizes, rings, and belts.
+# Deposits, blockers, modifiers, and source-specific effects are left to Galaxy Forge.
+
+turk_gunes_starting_system = {
+	name = "TURK_GUNES_SYSTEM"
+	class = "sc_g"
+
+	usage = custom_empire
+	flags = { empire_home_system }
+
+	# The engine applies an outer margin to asteroid belts, so their radii need
+	# extra headroom below the strict 600-system limit. Preserve their source
+	# ordering at 25-unit intervals, offset from the outer planet orbits.
+	asteroid_belt = {
+		type = space_fauna_belt
+		radius = 412.5
+	}
+	asteroid_belt = {
+		type = crystal_asteroid_belt
+		radius = 437.5
+	}
+	asteroid_belt = {
+		type = icy_asteroid_belt
+		radius = 462.5
+	}
+	asteroid_belt = {
+		type = rocky_asteroid_belt
+		radius = 487.5
+	}
+	asteroid_belt = {
+		type = debris_asteroid_belt
+		radius = 512.5
+	}
+	asteroid_belt = {
+		type = empty_asteroid_belt
+		radius = 537.5
+	}
+
+	init_effect = {
+		every_neighbor_system = {
+			set_star_flag = empire_cluster
+			every_neighbor_system = {
+				set_star_flag = empire_cluster
+			}
+		}
+	}
+
+	# GÜNEŞ and inner worlds.  Initializer orbits are relative to the
+	# preceding sibling, so these values are deltas converted from the source
+	# save's absolute polar coordinates.
+	planet = {
+		name = "TURK_GUNES_STAR"
+		class = "pc_g_star"
+		orbit_distance = 0
+		orbit_angle = 0
+		size = 50
+		has_ring = no
+	}
+
+	planet = {
+		name = "TURK_GUNES_MERCURY"
+		class = "pc_continental"
+		orbit_distance = 50
+		orbit_angle = 50
+		size = 10
+		has_ring = no
+		deposit_blockers = none
+		modifiers = none
+	}
+
+	planet = {
+		name = "TURK_GUNES_VENUS"
+		class = "pc_continental"
+		orbit_distance = 50
+		orbit_angle = 100
+		size = 17
+		has_ring = no
+		deposit_blockers = none
+		modifiers = none
+	}
+
+	planet = {
+		name = "TURK_GUNES_EARTH"
+		class = "pc_continental"
+		orbit_distance = 50
+		orbit_angle = 50
+		size = 20
+		home_planet = yes
+		has_ring = no
+		entity = "continental_planet_earth_entity"
+		deposit_blockers = none
+		modifiers = none
+		init_effect = {
+			prevent_anomaly = yes
+			generate_empire_home_planet = yes
+		}
+
+		moon = {
+			name = "TURK_GUNES_LUNA"
+			class = "pc_continental"
+			size = 4
+			orbit_distance = 15
+			orbit_angle = 200
+			has_ring = no
+			deposit_blockers = none
+			modifiers = none
+		}
+	}
+
+	planet = {
+		name = "TURK_GUNES_MARS"
+		class = "pc_continental"
+		orbit_distance = 50
+		orbit_angle = 50
+		size = 13
+		has_ring = no
+		deposit_blockers = none
+		modifiers = none
+	}
+
+	planet = {
+		name = "TURK_GUNES_JUPITER"
+		class = "pc_continental"
+		orbit_distance = 50
+		orbit_angle = 50
+		size = 35
+		has_ring = no
+		deposit_blockers = none
+		modifiers = none
+
+		moon = {
+			name = "TURK_GUNES_IO"
+			class = "pc_continental"
+			size = 6
+			orbit_distance = 16
+			orbit_angle = 300
+			has_ring = no
+			deposit_blockers = none
+			modifiers = none
+		}
+		moon = {
+			name = "TURK_GUNES_EUROPA"
+			class = "pc_continental"
+			size = 6
+			orbit_distance = 2.5
+			orbit_angle = -200
+			has_ring = no
+			deposit_blockers = none
+			modifiers = none
+		}
+		moon = {
+			name = "TURK_GUNES_GANYMEDE"
+			class = "pc_continental"
+			size = 9
+			orbit_distance = 2.5
+			orbit_angle = 100
+			has_ring = no
+			deposit_blockers = none
+			modifiers = none
+		}
+		moon = {
+			name = "TURK_GUNES_CALLISTO"
+			class = "pc_continental"
+			size = 7
+			orbit_distance = 2.5
+			orbit_angle = -150
+			has_ring = no
+			deposit_blockers = none
+			modifiers = none
+		}
+	}
+
+	planet = {
+		name = "TURK_GUNES_SATURN"
+		class = "pc_continental"
+		orbit_distance = 50
+		orbit_angle = 50
+		size = 30
+		has_ring = yes
+		deposit_blockers = none
+		modifiers = none
+
+		moon = {
+			name = "TURK_GUNES_TITAN"
+			class = "pc_continental"
+			size = 8
+			orbit_distance = 19
+			orbit_angle = 200
+			has_ring = no
+			deposit_blockers = none
+			modifiers = none
+		}
+	}
+
+	planet = {
+		name = "TURK_GUNES_URANUS"
+		class = "pc_continental"
+		orbit_distance = 50
+		orbit_angle = 50
+		size = 20
+		has_ring = no
+		deposit_blockers = none
+		modifiers = none
+	}
+
+	planet = {
+		name = "TURK_GUNES_NEPTUNE"
+		class = "pc_continental"
+		orbit_distance = 50
+		orbit_angle = 50
+		size = 20
+		has_ring = no
+		deposit_blockers = none
+		modifiers = none
+
+		moon = {
+			name = "TURK_GUNES_TRITON"
+			class = "pc_continental"
+			size = 6
+			orbit_distance = 11
+			orbit_angle = 200
+			has_ring = no
+			deposit_blockers = none
+			modifiers = none
+		}
+	}
+
+	planet = {
+		name = "TURK_GUNES_PLUTO"
+		class = "pc_continental"
+		orbit_distance = 50
+		orbit_angle = 50
+		size = 5
+		has_ring = no
+		deposit_blockers = none
+		modifiers = none
+	}
+	planet = {
+		name = "TURK_GUNES_MAKEMAKE"
+		class = "pc_ice_asteroid"
+		orbit_distance = 50
+		orbit_angle = -150
+		size = 5
+		has_ring = no
+		modifiers = none
+	}
+	planet = {
+		name = "TURK_GUNES_HAUMEA"
+		class = "pc_ice_asteroid"
+		orbit_distance = 0
+		orbit_angle = -50
+		size = 5
+		has_ring = no
+		modifiers = none
+	}
+	planet = {
+		name = "TURK_GUNES_VARUNA"
+		class = "pc_ice_asteroid"
+		orbit_distance = 0
+		orbit_angle = -100
+		size = 5
+		has_ring = no
+		modifiers = none
+	}
+
+	# Source save: the small bodies share the 500-radius orbit outside Pluto.
+	planet = {
+		name = "TURK_GUNES_CERES"
+		class = "pc_asteroid"
+		orbit_distance = 0
+		orbit_angle = 50
+		size = 5
+		has_ring = no
+		modifiers = none
+	}
+	planet = {
+		name = "TURK_GUNES_PALLAS"
+		class = "pc_asteroid"
+		orbit_distance = 0
+		orbit_angle = -100
+		size = 5
+		has_ring = no
+		modifiers = none
+	}
+	planet = {
+		name = "TURK_GUNES_JUNO"
+		class = "pc_asteroid"
+		orbit_distance = 0
+		orbit_angle = -50
+		size = 5
+		has_ring = no
+		modifiers = none
+	}
+	planet = {
+		name = "TURK_GUNES_VESTA"
+		class = "pc_asteroid"
+		orbit_distance = 0
+		orbit_angle = -60
+		size = 5
+		has_ring = no
+		modifiers = none
+	}
+
+	# Keep this outer body at its verified 550-unit orbit while the belts are
+	# pulled inward to satisfy the engine's system bounding-box limit.
+	planet = {
+		name = "TURK_GUNES_ASTRAL_SCAR"
+		class = "pc_astral_scar"
+		orbit_distance = 50
+		orbit_angle = -125
+		size = 24
+		has_ring = no
+		modifiers = none
+	}
+}

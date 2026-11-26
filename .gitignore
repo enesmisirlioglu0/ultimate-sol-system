@@ -1,0 +1,10 @@
+# The copied save is a private source artifact. Never publish it to GitHub/Steam.
+source-save/*.sav
+
+# Stellaris and macOS create these locally.
+.DS_Store
+*.log
+
+# Temporary visual-test captures and a machine-specific launcher descriptor.
+.visual-test.*/
+local-descriptor.mod
