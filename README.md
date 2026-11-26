@@ -65,7 +65,9 @@ Steam Atölyesi'ndeki oynanabilir paket `mod/` içindeki bağımsız mod dosyala
 oluşur; GitHub deposu bunlara ek olarak dokümantasyon ve doğrulama aracını içerir.
 
 Steam Atölyesi açıklaması için hazır BBCode metni
-[`WORKSHOP-DESCRIPTION.txt`](WORKSHOP-DESCRIPTION.txt) dosyasındadır.
+[`WORKSHOP-DESCRIPTION.txt`](WORKSHOP-DESCRIPTION.txt) dosyasındadır; aynı metin,
+Launcher'ın yüklemesi için [`mod/description.txt`](mod/description.txt) içine de
+eklenmiştir.
 
 ### v0.2.1
 

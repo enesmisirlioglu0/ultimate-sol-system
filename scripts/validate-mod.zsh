@@ -5,10 +5,12 @@ project_root="${0:A:h:h}"
 initializer="$project_root/mod/common/solar_system_initializers/turk_gunes_starting_system.txt"
 descriptor="$project_root/mod/descriptor.mod"
 thumbnail="$project_root/mod/thumbnail.png"
+workshop_description="$project_root/mod/description.txt"
 
 [[ -f "$initializer" ]] || { print -u2 "Missing initializer: $initializer"; exit 1; }
 [[ -f "$descriptor" ]] || { print -u2 "Missing descriptor: $descriptor"; exit 1; }
 [[ -s "$thumbnail" ]] || { print -u2 "Missing or empty Workshop thumbnail: $thumbnail"; exit 1; }
+[[ -s "$workshop_description" ]] || { print -u2 "Missing or empty Workshop description: $workshop_description"; exit 1; }
 
 rg -q '^turk_gunes_starting_system = \{' "$initializer"
 rg -q 'usage = custom_empire' "$initializer"
