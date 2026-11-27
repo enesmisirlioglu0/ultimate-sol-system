@@ -8,3 +8,8 @@ source-save/*.sav
 # Temporary visual-test captures and a machine-specific launcher descriptor.
 .visual-test.*/
 local-descriptor.mod
+
+# Local Workshop artwork, source captures, render inputs, and experiments.
+# The playable mod package is self-contained in mod/; keep this production
+# archive on this machine rather than publishing game-derived artwork to Git.
+/workshop-art/

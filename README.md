@@ -71,6 +71,17 @@ Steam Atölyesi açıklaması için hazır BBCode metni
 Launcher'ın yüklemesi için [`mod/description.txt`](mod/description.txt) içine de
 eklenmiştir.
 
+## Yerel Workshop görsel arşivi
+
+`workshop-art/` klasörü, onaylanmış kapak görselini yeniden üretebilmek için
+kullanılan ham üstten sistem haritasını, Stellaris'in yeşil kolonileştirilebilir
+dünya simge sayfasını, kaynak ekran görüntülerini ve erken kapak denemelerini
+yerelde saklar. Oyun tarafından yüklenmez ve GitHub'a gönderilmez.
+
+Buradaki `final/01-cover-ultimate-sol-system-green-sprites.jpg`, yayımlanan
+yeşil gezegen ve uydu simgeli kapaktır. `scripts/` altındaki nihai renderer,
+bu görselin tekrar gerekmesi hâlinde kullanılmak üzere aynı arşivde tutulur.
+
 ### v0.2.1
 
 - Sistem yarıçapı uyarısını gidermek için altı dış asteroid kuşağı güvenli,
